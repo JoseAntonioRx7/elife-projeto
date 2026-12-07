@@ -1,10 +1,10 @@
-(
-echo node_modules/
-echo venv/
-echo __pycache__/
-echo .env
-echo dist/
-echo build/
-echo .vscode/
-echo *.log
-) > .gitignore
+node_modules/
+venv/
+__pycache__/
+*.py[cod]
+.env
+backend/.env
+dist/
+build/
+.vscode/
+*.log
